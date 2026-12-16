@@ -1,7 +1,7 @@
 <h2 align="center">💻 Welcome to My GitHub Profile!</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=58a6ff&size=26&center=true&vCenter=true&width=650&lines=Hi+I'm+Lithira+Liyanage;Information+Technology+Student;Web+Developer;AI+Engineering;Python+%7C+Spring+Boot+%7C+MERN+Learner" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=58a6ff&size=26&center=true&vCenter=true&width=650&lines=Hi+I'm+Lithira+Liyanage;Information+Technology+Student;Developer;AI+Engineering;Python+%7C+Spring+Boot+%7C+MERN+Learner" />
 </p>
 
 ---
@@ -21,7 +21,7 @@
   
   <li>🔭 Working on University & Personal Projects</li>
   
-  <li>🎯 Goal: Become a AI Engineer | AI/ML Enthusiast</li>
+  <li>🎯 Goal: Become a Researcher | AI Enthusiast</li>
   
   <li>💡 Passionate about building scalable and user-friendly applications</li>
   
