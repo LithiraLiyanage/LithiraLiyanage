@@ -1,53 +1,67 @@
-<img src="./profile/highlands.svg" width="100%" alt="Lithira Liyanage · Full-stack development and applied NLP · SLIIT, Sri Lanka">
+<img width="100%" src="./profile/neon-0.svg" alt="Lithira Liyanage — Full-stack developer and applied AI · SLIIT, Sri Lanka">
 
 <p align="center">
-  <a href="https://lithira-liyanage.vercel.app/"><b>Portfolio ↗</b></a>　·　
-  <a href="https://www.linkedin.com/in/lithira-liyanage-667b99403/">LinkedIn</a>　·　
-  <a href="mailto:lithiraliyanage666@gmail.com">Email</a>　·　
-  <a href="https://medium.com/@lithiraliyanage666">Medium</a>
+  <a href="https://lithira-liyanage.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-7844de?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/lithira-liyanage-667b99403/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0879cf?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
+  <a href="mailto:lithiraliyanage666@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-db3660?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+  <a href="https://medium.com/@lithiraliyanage666"><img alt="Medium" src="https://img.shields.io/badge/Medium-087c70?style=for-the-badge&amp;logo=medium&amp;logoColor=white"></a>
 </p>
 
-I'm Lithira, a final-year IT undergraduate at **SLIIT** in Sri Lanka. I build web applications with React and Laravel, and I study how language models interpret the words people use in reviews.
+<img align="right" width="38%" src="./Coding.gif" alt="Developer working at a computer">
 
-**Open to full-time roles** in software engineering and applied AI.
+## 👋 Hi, I'm Lithira
 
-## Selected work
+I'm a final-year IT undergraduate at **SLIIT** in Sri Lanka. I build web applications with **React and Laravel** and explore how language models interpret real reviews.
 
-#### [Serendib Sense ↗](https://github.com/LithiraLiyanage/Serendib-Sense)　·　Tourism sentiment analysis
+🧠 **Research** · NLP, explainable AI and Sinhala–English text
 
-I compared three models on **2,423 held-out reviews**. DistilBERT reached **86.75% accuracy** and **0.7203 macro F1**. The most interesting result was where it struggled. [See the evaluation →](https://github.com/LithiraLiyanage/Serendib-Sense/blob/main/reports/final_research_results.json)
+💻 **Engineering** · Web applications, APIs and automated tests
 
-#### [Auto-Nexa ↗](https://github.com/LithiraLiyanage/Auto-Nexa-VSMS)　·　Workshop operations
+🟢 **Open to full-time roles** in software engineering and applied AI
 
-I built a system that follows a vehicle from booking to payment. Role permissions control who can update a job, and database transactions keep related changes together. [Explore the test cases →](https://github.com/LithiraLiyanage/Auto-Nexa-VSMS/blob/main/docs/TEST_CASES.md)
+<br clear="right">
 
-#### [Gaja Wanshaya LK ↗](https://github.com/LithiraLiyanage/Gaja-Wanshaya-LK)　·　ගජ වංශය
+## ⚡ Selected projects
 
-I built a Sinhala-first guide to Sri Lanka’s elephants. Visitors can explore tusker profiles, discover wildlife locations and test their knowledge with quizzes.
+<p align="center">
+  <a href="https://github.com/LithiraLiyanage/Serendib-Sense"><img width="49%" src="./profile/neon-1.svg" alt="Serendib-Sense repository"></a>
+  <a href="https://github.com/LithiraLiyanage/Auto-Nexa-VSMS"><img width="49%" src="./profile/neon-2.svg" alt="Auto-Nexa-VSMS repository"></a>
+</p>
 
-#### [CareLink ↗](https://github.com/LithiraLiyanage/CareLink-App)　·　Mobile companionship
+<p align="center">
+  <a href="https://github.com/LithiraLiyanage/Codeguard-AI"><img width="49%" src="./profile/neon-3.svg" alt="Codeguard-AI repository"></a>
+  <a href="https://github.com/LithiraLiyanage/UniSync-Project"><img width="49%" src="./profile/neon-4.svg" alt="UniSync-Project repository"></a>
+</p>
 
-I worked with a team on a Flutter app that connects older adults with student companions and helps families follow wellbeing check-ins.
+<p align="center">
+  <a href="https://github.com/LithiraLiyanage/CareLink-App"><img width="49%" src="./profile/neon-5.svg" alt="CareLink-App repository"></a>
+  <a href="https://github.com/LithiraLiyanage/Gaja-Wanshaya-LK"><img width="49%" src="./profile/neon-6.svg" alt="Gaja-Wanshaya-LK repository"></a>
+</p>
 
-## Research interests
+## 🧬 Inside Serendib Sense
 
-**How well do sentiment models understand mixed experiences?** In Serendib Sense, DistilBERT correctly identified only 159 of 325 neutral reviews. I want to explore where star ratings and written feedback disagree, especially when people switch between Sinhala and English.
+**Can a model tell when a traveller has mixed feelings?** I compared three sentiment models on 2,423 held-out tourism reviews. DistilBERT reached **86.75% accuracy** and **0.7203 macro F1**, but it identified only **159 of 325 neutral reviews** correctly.
 
-My longer-term interests include explainable AI, low-resource languages and model evaluation.
+That gap is why I want to study where written feedback and star ratings disagree, especially when people switch between Sinhala and English.
 
-## Tools I use
+[Explore the results ↗](https://github.com/LithiraLiyanage/Serendib-Sense/blob/main/reports/final_research_results.json) · [Read the evaluation code ↗](https://github.com/LithiraLiyanage/Serendib-Sense/blob/main/src/final_research_evaluation.py)
 
-| Area | Technologies |
-| :--- | :--- |
-| Frontend & mobile | React · TypeScript · JavaScript · Tailwind CSS · Flutter |
-| Backend | Laravel · PHP · FastAPI · Node.js · Spring Boot |
-| Machine learning | Python · scikit-learn · pandas · NumPy · Hugging Face Transformers |
-| Data | MySQL · SQLite · MongoDB · Firebase |
-| Testing & delivery | Pest · pytest · Playwright · GitHub Actions · Docker · Vercel |
+## 🛠️ My toolkit
 
-<details>
-<summary><b>📊 GitHub activity, languages and contribution history</b></summary>
-<br>
+**Frontend & mobile**
+
+![React, TypeScript, JavaScript, HTML, CSS, Tailwind, Flutter](https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,flutter&theme=dark)
+
+**Backend & data**
+
+![Laravel, PHP, Node.js, FastAPI, Spring, MySQL, MongoDB, Firebase](https://skillicons.dev/icons?i=laravel,php,nodejs,fastapi,spring,mysql,mongodb,firebase&theme=dark)
+
+**Machine learning & delivery**
+
+![Python, scikit-learn, Git, GitHub Actions, Docker, Vercel, Postman](https://skillicons.dev/icons?i=python,sklearn,git,githubactions,docker,vercel,postman&theme=dark)
+
+## 📈 GitHub activity
+
 <p align="center">
   <img width="48%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub statistics">
   <img width="48%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Languages by repository">
@@ -56,10 +70,8 @@ My longer-term interests include explainable AI, low-resource languages and mode
   <img width="72%" src="https://streak-stats.demolab.com?user=LithiraLiyanage&amp;theme=react&amp;hide_border=true&amp;background=0D1117&amp;ring=00D9FF&amp;fire=00D9FF&amp;currStreakLabel=58A6FF" alt="Contribution streak">
 </p>
 <img width="100%" src="https://raw.githubusercontent.com/LithiraLiyanage/LithiraLiyanage/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph">
-</details>
 
-### Let's connect
+
+## 🤝 Let's connect
 
 Have a role, research question or collaboration in mind? [Email me](mailto:lithiraliyanage666@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/lithira-liyanage-667b99403/).
-
-
