@@ -19,8 +19,6 @@ I'm a final-year IT undergraduate at SLIIT, Sri Lanka, passionate about Software
 
 🧠 **Research Interests** · Explainable AI, multilingual NLP, model evaluation and emerging technologies
 
-🟢 **Open to Opportunities** · Full-time roles in software engineering, full-stack development and AI
-
 <br clear="right">
 
 ## ✨ Selected projects
