@@ -1,4 +1,4 @@
-<img width="100%" src="./profile/lithira-code.svg" alt="Lithira Liyanage — Full-stack developer and machine learning · SLIIT, Sri Lanka">
+<img width="100%" src="./profile/lithira-blue.svg" alt="Lithira Liyanage — Full-stack developer and machine learning · SLIIT, Sri Lanka">
 
 <p align="center">
   <a href="https://lithira-liyanage.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-7844de?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"></a>
