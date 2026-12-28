@@ -1,4 +1,4 @@
-<img width="100%" src="./profile/neon-0.svg" alt="Lithira Liyanage — Full-stack developer and applied AI · SLIIT, Sri Lanka">
+<img width="100%" src="./profile/lithira-code.svg" alt="Lithira Liyanage — Full-stack developer and machine learning · SLIIT, Sri Lanka">
 
 <p align="center">
   <a href="https://lithira-liyanage.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-7844de?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"></a>
@@ -21,22 +21,22 @@ I'm a final-year IT undergraduate at **SLIIT** in Sri Lanka. I build web applica
 
 <br clear="right">
 
-## ⚡ Selected projects
+## Selected projects
 
-<p align="center">
-  <a href="https://github.com/LithiraLiyanage/Serendib-Sense"><img width="49%" src="./profile/neon-1.svg" alt="Serendib-Sense repository"></a>
-  <a href="https://github.com/LithiraLiyanage/Auto-Nexa-VSMS"><img width="49%" src="./profile/neon-2.svg" alt="Auto-Nexa-VSMS repository"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/LithiraLiyanage/Codeguard-AI"><img width="49%" src="./profile/neon-3.svg" alt="Codeguard-AI repository"></a>
-  <a href="https://github.com/LithiraLiyanage/UniSync-Project"><img width="49%" src="./profile/neon-4.svg" alt="UniSync-Project repository"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/LithiraLiyanage/CareLink-App"><img width="49%" src="./profile/neon-5.svg" alt="CareLink-App repository"></a>
-  <a href="https://github.com/LithiraLiyanage/Gaja-Wanshaya-LK"><img width="49%" src="./profile/neon-6.svg" alt="Gaja-Wanshaya-LK repository"></a>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/LithiraLiyanage/Serendib-Sense"><img src="https://raw.githubusercontent.com/LithiraLiyanage/Serendib-Sense/main/frontend/public/brand/ella.jpg" width="100%" alt="Serendib Sense"><br><br><strong>Serendib Sense ↗</strong></a><br>Comparing three sentiment models on Sri Lankan tourism reviews.</td>
+<td width="50%" valign="top"><a href="https://github.com/LithiraLiyanage/Auto-Nexa-VSMS"><img src="https://raw.githubusercontent.com/LithiraLiyanage/Auto-Nexa-VSMS/main/docs/screenshots/02-dashboard.png" width="100%" alt="Auto-Nexa"><br><br><strong>Auto-Nexa ↗</strong></a><br>From the first service booking to the final invoice.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/LithiraLiyanage/Codeguard-AI"><img src="https://raw.githubusercontent.com/LithiraLiyanage/Codeguard-AI/main/screenshots/codeguard.PNG" width="100%" alt="CodeGuard AI"><br><br><strong>CodeGuard AI ↗</strong></a><br>Reviewing code with Python AST and language-specific rules.</td>
+<td width="50%" valign="top"><a href="https://github.com/LithiraLiyanage/UniSync-Project"><img src="./profile/campus-pass.svg" width="100%" alt="UniSync"><br><br><strong>UniSync ↗</strong></a><br>Campus transport, academics and student life in one place.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/LithiraLiyanage/CareLink-App"><img src="./profile/check-in.svg" width="100%" alt="CareLink"><br><br><strong>CareLink ↗</strong></a><br>Helping older adults stay in touch with student companions.</td>
+<td width="50%" valign="top"><a href="https://github.com/LithiraLiyanage/Gaja-Wanshaya-LK"><img src="https://raw.githubusercontent.com/LithiraLiyanage/Gaja-Wanshaya-LK/main/docs/screenshots/home.jpg" width="100%" alt="Gaja Wanshaya LK"><br><br><strong>Gaja Wanshaya LK ↗</strong></a><br>A Sinhala guide to Sri Lanka’s elephants and their stories.</td>
+</tr>
+</table>
 
 ## 🧬 Inside Serendib Sense
 
