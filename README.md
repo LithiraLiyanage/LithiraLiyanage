@@ -89,17 +89,50 @@ Explore Sri Lanka’s elephants through Sinhala stories, maps and quizzes.
 
 ## 🛠️ My toolkit
 
-**Frontend & mobile**
-
-![React, TypeScript, JavaScript, HTML, CSS, Tailwind, Flutter](https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,flutter&theme=dark)
-
-**Backend & data**
-
-![Laravel, PHP, Node.js, FastAPI, Spring, MySQL, MongoDB, Firebase](https://skillicons.dev/icons?i=laravel,php,nodejs,fastapi,spring,mysql,mongodb,firebase&theme=dark)
-
-**Machine learning & delivery**
-
-![Python, scikit-learn, Git, GitHub Actions, Docker, Vercel, Postman](https://skillicons.dev/icons?i=python,sklearn,git,githubactions,docker,vercel,postman&theme=dark)
+<table width="100%">
+<tr>
+<td align="center" width="50%" valign="middle">
+  <strong>💻 Languages</strong><br><br>
+  <img width="84%" src="https://skillicons.dev/icons?i=py,java,js,ts,php,dart&amp;theme=dark&amp;perline=6" alt="Python, Java, JavaScript, TypeScript, PHP, Dart" title="Python, Java, JavaScript, TypeScript, PHP, Dart">
+  <br><br>
+</td>
+<td align="center" width="50%" valign="middle">
+  <strong>🎨 Frontend &amp; mobile</strong><br><br>
+  <img width="84%" src="https://skillicons.dev/icons?i=react,flutter,html,css,tailwind,vite&amp;theme=dark&amp;perline=6" alt="React, Flutter, HTML, CSS, Tailwind CSS, Vite" title="React, Flutter, HTML, CSS, Tailwind CSS, Vite">
+  <br><br>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%" valign="middle">
+  <strong>⚙️ Backend &amp; APIs</strong><br><br>
+  <img width="84%" src="https://skillicons.dev/icons?i=laravel,nodejs,express,fastapi,spring,postman&amp;theme=dark&amp;perline=6" alt="Laravel, Node.js, Express, FastAPI, Spring Boot, Postman" title="Laravel, Node.js, Express, FastAPI, Spring Boot, Postman">
+  <br><br>
+</td>
+<td align="center" width="50%" valign="middle">
+  <strong>🧠 Machine learning &amp; data</strong><br><br>
+  <img width="13%" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python"> <img width="13%" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy"> <img width="13%" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="pandas" title="pandas"> <img width="13%" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" title="scikit-learn"> <img width="13%" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch"> <img width="13%" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" title="Jupyter">
+  <br><br>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%" valign="middle">
+  <strong>🗄️ Databases &amp; storage</strong><br><br>
+  <img width="56%" src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb,firebase&amp;theme=dark&amp;perline=6" alt="MySQL, SQLite, MongoDB, Firebase" title="MySQL, SQLite, MongoDB, Firebase">
+  <br><br>
+</td>
+<td align="center" width="50%" valign="middle">
+  <strong>🚀 Version control &amp; deployment</strong><br><br>
+  <img width="70%" src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel&amp;theme=dark&amp;perline=6" alt="Git, GitHub, GitHub Actions, Docker, Vercel" title="Git, GitHub, GitHub Actions, Docker, Vercel">
+  <br><br>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+  <strong>🧪 Testing &amp; code quality</strong><br><br>
+  <img src="https://img.shields.io/badge/Playwright-23864C?style=flat-square" alt="Playwright"> <img src="https://img.shields.io/badge/pytest-176EB0?style=flat-square" alt="pytest"> <img src="https://img.shields.io/badge/Pest-943BC6?style=flat-square" alt="Pest"> <img src="https://img.shields.io/badge/ESLint-5346BD?style=flat-square" alt="ESLint"> <img src="https://img.shields.io/badge/Prettier-AD4B22?style=flat-square" alt="Prettier">
+</td>
+</tr>
+</table>
 
 ## 📈 GitHub activity
 
