@@ -23,20 +23,17 @@ I'm a final-year IT undergraduate at **SLIIT** in Sri Lanka. I build web applica
 
 ## Selected projects
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/LithiraLiyanage/Serendib-Sense"><img src="https://raw.githubusercontent.com/LithiraLiyanage/Serendib-Sense/main/frontend/public/brand/ella.jpg" width="100%" alt="Serendib Sense"><br><br><strong>Serendib Sense ↗</strong></a><br>Comparing three sentiment models on Sri Lankan tourism reviews.</td>
-<td width="50%" valign="top"><a href="https://github.com/LithiraLiyanage/Auto-Nexa-VSMS"><img src="https://raw.githubusercontent.com/LithiraLiyanage/Auto-Nexa-VSMS/main/docs/screenshots/02-dashboard.png" width="100%" alt="Auto-Nexa"><br><br><strong>Auto-Nexa ↗</strong></a><br>From the first service booking to the final invoice.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/LithiraLiyanage/Codeguard-AI"><img src="https://raw.githubusercontent.com/LithiraLiyanage/Codeguard-AI/main/screenshots/codeguard.PNG" width="100%" alt="CodeGuard AI"><br><br><strong>CodeGuard AI ↗</strong></a><br>Reviewing code with Python AST and language-specific rules.</td>
-<td width="50%" valign="top"><a href="https://github.com/LithiraLiyanage/UniSync-Project"><img src="./profile/campus-pass.svg" width="100%" alt="UniSync"><br><br><strong>UniSync ↗</strong></a><br>Campus transport, academics and student life in one place.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/LithiraLiyanage/CareLink-App"><img src="./profile/check-in.svg" width="100%" alt="CareLink"><br><br><strong>CareLink ↗</strong></a><br>Helping older adults stay in touch with student companions.</td>
-<td width="50%" valign="top"><a href="https://github.com/LithiraLiyanage/Gaja-Wanshaya-LK"><img src="https://raw.githubusercontent.com/LithiraLiyanage/Gaja-Wanshaya-LK/main/docs/screenshots/home.jpg" width="100%" alt="Gaja Wanshaya LK"><br><br><strong>Gaja Wanshaya LK ↗</strong></a><br>A Sinhala guide to Sri Lanka’s elephants and their stories.</td>
-</tr>
-</table>
+**[Serendib Sense](https://github.com/LithiraLiyanage/Serendib-Sense)** · Compares how three models interpret tourism reviews from Sri Lanka.
+
+**[Auto-Nexa](https://github.com/LithiraLiyanage/Auto-Nexa-VSMS)** · Helps workshops manage bookings, repairs, spare parts and invoices.
+
+**[CodeGuard AI](https://github.com/LithiraLiyanage/Codeguard-AI)** · Flags potential bugs in Python, JavaScript and Java code.
+
+**[UniSync](https://github.com/LithiraLiyanage/UniSync-Project)** · Brings academic resources, campus transport and a student marketplace together.
+
+**[CareLink](https://github.com/LithiraLiyanage/CareLink-App)** · Connects older adults with student companions for regular check-ins.
+
+**[Gaja Wanshaya LK](https://github.com/LithiraLiyanage/Gaja-Wanshaya-LK)** · A Sinhala guide to Sri Lanka’s elephants, with profiles, maps and quizzes.
 
 ## 🧬 Inside Serendib Sense
 
