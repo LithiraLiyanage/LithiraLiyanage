@@ -1,8 +1,4 @@
-<img src="./profile/hero.svg" width="100%" alt="Lithira Liyanage — Full-Stack Developer · Applied ML and NLP · Sri Lanka">
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=19&amp;pause=1900&amp;color=209CAE&amp;center=true&amp;vCenter=true&amp;width=540&amp;lines=Building+software+for+everyday+work;Exploring+how+machines+read+language;Testing+what+models+get+wrong" alt="Full-stack development and language model evaluation">
-</p>
+<img src="./profile/highlands.svg" width="100%" alt="Lithira Liyanage · Full-stack development and applied NLP · SLIIT, Sri Lanka">
 
 <p align="center">
   <a href="https://lithira-liyanage.vercel.app/"><b>Portfolio ↗</b></a>　·　
@@ -11,25 +7,27 @@
   <a href="https://medium.com/@lithiraliyanage666">Medium</a>
 </p>
 
-## Hi, I'm Lithira 👋
+I'm Lithira, a final-year IT undergraduate at **SLIIT** in Sri Lanka. I build web applications with React and Laravel, and I study how language models interpret the words people use in reviews.
 
-<img align="right" width="29%" src="./profile/workstation.svg" alt="Animated model training terminal">
-
-I'm a final-year IT undergraduate at **SLIIT** in Sri Lanka. I build web applications with React and Laravel and use Python to study how language models interpret text.
-
-I like tracing a problem from the first user interaction to the database, whether it's a mechanic completing a repair or a traveller describing a mixed experience.
-
-🟢 **Open to full-time roles** in software engineering and applied AI.
-
-<br clear="right">
+**Open to full-time roles** in software engineering and applied AI.
 
 ## Selected work
 
-| 🌴 [Serendib Sense](https://github.com/LithiraLiyanage/Serendib-Sense) | 🚗 [Auto-Nexa](https://github.com/LithiraLiyanage/Auto-Nexa-VSMS) |
-| :--- | :--- |
-| I compared three sentiment models on **2,423 held-out tourism reviews**. DistilBERT achieved **86.75% accuracy** and **0.7203 macro F1**. [Evaluation report ↗](https://github.com/LithiraLiyanage/Serendib-Sense/blob/main/reports/final_research_results.json) | I built a workshop system that takes a vehicle from booking to payment. Role permissions control who can update a job, and database transactions keep related changes together. [Test cases ↗](https://github.com/LithiraLiyanage/Auto-Nexa-VSMS/blob/main/docs/TEST_CASES.md) |
-| **🐘 [Gaja Wanshaya LK](https://github.com/LithiraLiyanage/Gaja-Wanshaya-LK)** | **📱 [CareLink](https://github.com/LithiraLiyanage/CareLink-App)** |
-| I built a Sinhala-first guide to Sri Lanka’s elephants. Visitors can explore tusker profiles, discover wildlife locations and test their knowledge with quizzes. | I worked with a team on a Flutter app that connects older adults with student companions and helps families follow wellbeing check-ins. |
+#### [Serendib Sense ↗](https://github.com/LithiraLiyanage/Serendib-Sense)　·　Tourism sentiment analysis
+
+I compared three models on **2,423 held-out reviews**. DistilBERT reached **86.75% accuracy** and **0.7203 macro F1**. The most interesting result was where it struggled. [See the evaluation →](https://github.com/LithiraLiyanage/Serendib-Sense/blob/main/reports/final_research_results.json)
+
+#### [Auto-Nexa ↗](https://github.com/LithiraLiyanage/Auto-Nexa-VSMS)　·　Workshop operations
+
+I built a system that follows a vehicle from booking to payment. Role permissions control who can update a job, and database transactions keep related changes together. [Explore the test cases →](https://github.com/LithiraLiyanage/Auto-Nexa-VSMS/blob/main/docs/TEST_CASES.md)
+
+#### [Gaja Wanshaya LK ↗](https://github.com/LithiraLiyanage/Gaja-Wanshaya-LK)　·　ගජ වංශය
+
+I built a Sinhala-first guide to Sri Lanka’s elephants. Visitors can explore tusker profiles, discover wildlife locations and test their knowledge with quizzes.
+
+#### [CareLink ↗](https://github.com/LithiraLiyanage/CareLink-App)　·　Mobile companionship
+
+I worked with a team on a Flutter app that connects older adults with student companions and helps families follow wellbeing check-ins.
 
 ## Research interests
 
@@ -64,4 +62,4 @@ My longer-term interests include explainable AI, low-resource languages and mode
 
 Have a role, research question or collaboration in mind? [Email me](mailto:lithiraliyanage666@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/lithira-liyanage-667b99403/).
 
-<img src="./profile/wave.svg" width="100%" alt="">
+
