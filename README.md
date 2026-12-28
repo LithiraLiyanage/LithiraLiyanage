@@ -25,7 +25,7 @@ I'm a final-year IT undergraduate at SLIIT, Sri Lanka, passionate about Software
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="45%" valign="top">
 
 ### 🌴 [Serendib Sense ↗](https://github.com/LithiraLiyanage/Serendib-Sense)
 
@@ -34,7 +34,7 @@ What do travellers love about Sri Lanka? I compared three sentiment models to fi
 `Python` `DistilBERT`
 
 </td>
-<td width="50%" valign="top">
+<td width="45%" valign="top">
 
 ### 🚙 [Auto-Nexa ↗](https://github.com/LithiraLiyanage/Auto-Nexa-VSMS)
 
@@ -45,7 +45,7 @@ Track a vehicle from its first booking through repairs, parts and payment.
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="45%" valign="top">
 
 ### 🛡️ [CodeGuard AI ↗](https://github.com/LithiraLiyanage/Codeguard-AI)
 
@@ -54,7 +54,7 @@ Spot potential bugs in Python, JavaScript and Java before merging code.
 `FastAPI` `Node.js`
 
 </td>
-<td width="50%" valign="top">
+<td width="45%" valign="top">
 
 ### 🎓 [UniSync ↗](https://github.com/LithiraLiyanage/UniSync-Project)
 
@@ -65,7 +65,7 @@ Find course materials, plan a campus trip or browse the student marketplace.
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="45%" valign="top">
 
 ### 💗 [CareLink ↗](https://github.com/LithiraLiyanage/CareLink-App)
 
@@ -74,7 +74,7 @@ Connect older adults with student companions for regular check-ins.
 `Flutter` `Firebase`
 
 </td>
-<td width="50%" valign="top">
+<td width="45%" valign="top">
 
 ### 🐘 [Gaja Wanshaya LK ↗](https://github.com/LithiraLiyanage/Gaja-Wanshaya-LK)
 
@@ -91,36 +91,36 @@ Explore Sri Lanka’s elephants through Sinhala stories, maps and quizzes.
 
 <table width="100%">
 <tr>
-<td align="center" width="50%" valign="middle">
+<td align="center" width="46%" valign="middle">
   <strong>💻 Languages</strong><br><br>
   <img width="84%" src="https://skillicons.dev/icons?i=py,java,js,ts,php,dart&amp;theme=dark&amp;perline=6" alt="Python, Java, JavaScript, TypeScript, PHP, Dart" title="Python, Java, JavaScript, TypeScript, PHP, Dart">
   <br><br>
 </td>
-<td align="center" width="50%" valign="middle">
+<td align="center" width="46%" valign="middle">
   <strong>🎨 Frontend &amp; mobile</strong><br><br>
   <img width="84%" src="https://skillicons.dev/icons?i=react,flutter,html,css,tailwind,vite&amp;theme=dark&amp;perline=6" alt="React, Flutter, HTML, CSS, Tailwind CSS, Vite" title="React, Flutter, HTML, CSS, Tailwind CSS, Vite">
   <br><br>
 </td>
 </tr>
 <tr>
-<td align="center" width="50%" valign="middle">
+<td align="center" width="46%" valign="middle">
   <strong>⚙️ Backend &amp; APIs</strong><br><br>
   <img width="84%" src="https://skillicons.dev/icons?i=laravel,nodejs,express,fastapi,spring,postman&amp;theme=dark&amp;perline=6" alt="Laravel, Node.js, Express, FastAPI, Spring Boot, Postman" title="Laravel, Node.js, Express, FastAPI, Spring Boot, Postman">
   <br><br>
 </td>
-<td align="center" width="50%" valign="middle">
+<td align="center" width="46%" valign="middle">
   <strong>🧠 Machine learning &amp; data</strong><br><br>
   <img width="13%" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python"> <img width="13%" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy"> <img width="13%" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="pandas" title="pandas"> <img width="13%" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" title="scikit-learn"> <img width="13%" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch"> <img width="13%" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" title="Jupyter">
   <br><br>
 </td>
 </tr>
 <tr>
-<td align="center" width="50%" valign="middle">
+<td align="center" width="46%" valign="middle">
   <strong>🗄️ Databases &amp; storage</strong><br><br>
   <img width="56%" src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb,firebase&amp;theme=dark&amp;perline=6" alt="MySQL, SQLite, MongoDB, Firebase" title="MySQL, SQLite, MongoDB, Firebase">
   <br><br>
 </td>
-<td align="center" width="50%" valign="middle">
+<td align="center" width="46%" valign="middle">
   <strong>🚀 Version control &amp; deployment</strong><br><br>
   <img width="70%" src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel&amp;theme=dark&amp;perline=6" alt="Git, GitHub, GitHub Actions, Docker, Vercel" title="Git, GitHub, GitHub Actions, Docker, Vercel">
   <br><br>
