@@ -1,4 +1,4 @@
-<img width="100%" src="./profile/lithira-blue.svg" alt="Lithira Liyanage — Full-stack developer and machine learning · SLIIT, Sri Lanka">
+<img width="100%" src="./profile/lithira-blue.svg" alt="Lithira Liyanage — Developer and AI Enthusiast · SLIIT ">
 
 <p align="center">
   <a href="https://lithira-liyanage.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-7844de?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"></a>
@@ -11,13 +11,15 @@
 
 ## 👋 Hi, I'm Lithira
 
-I'm a final-year IT undergraduate at **SLIIT** in Sri Lanka. I build web applications with **React and Laravel** and explore how language models interpret real reviews.
+I'm a final-year IT undergraduate at SLIIT, Sri Lanka, passionate about Software Engineering, Artificial Intelligence, and Machine Learning. I enjoy building web and mobile applications, developing intelligent systems, and exploring how AI can solve real-world problems.
 
-🧠 **Research** · NLP, explainable AI and Sinhala–English text
+💻 **Software Engineering** · Full-stack development, web and mobile applications, REST APIs and database systems
 
-💻 **Engineering** · Web applications, APIs and automated tests
+🤖 **AI & Machine Learning** · NLP, deep learning, sentiment analysis and intelligent systems
 
-🟢 **Open to full-time roles** in software engineering and applied AI
+🧠 **Research Interests** · Explainable AI, multilingual NLP, model evaluation and emerging technologies
+
+🟢 **Open to Opportunities** · Full-time roles in software engineering, full-stack development and AI
 
 <br clear="right">
 
@@ -86,15 +88,6 @@ Explore Sri Lanka’s elephants through Sinhala stories, maps and quizzes.
 </tr>
 </table>
 
-## 🔬 Inside Serendib Sense
-
-**Which reviews were hardest to classify?** DistilBERT reached **86.75% accuracy** and **0.7203 macro F1** overall. The breakdown shows how often it identified each sentiment correctly.
-
-<img width="100%" src="./profile/sentiment-recall.svg" alt="DistilBERT recall on 2,423 reviews. Positive 94.7%, neutral 48.9%, negative 69.0%.">
-
-The model labelled **131 of 325 neutral reviews as positive**. I want to explore where written feedback and star ratings disagree, especially when travellers switch between Sinhala and English.
-
-[Explore the results ↗](https://github.com/LithiraLiyanage/Serendib-Sense/blob/main/reports/final_research_results.json) · [Read the evaluation code ↗](https://github.com/LithiraLiyanage/Serendib-Sense/blob/main/src/final_research_evaluation.py)
 
 ## 🛠️ My toolkit
 
@@ -117,9 +110,9 @@ The model labelled **131 of 325 neutral reviews as positive**. I want to explore
   <img width="48%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Languages by repository">
 </p>
 <p align="center">
-  <img width="72%" src="https://streak-stats.demolab.com?user=LithiraLiyanage&amp;theme=react&amp;hide_border=true&amp;background=0D1117&amp;ring=00D9FF&amp;fire=00D9FF&amp;currStreakLabel=58A6FF" alt="Contribution streak">
+  <img width="65%" src="https://streak-stats.demolab.com?user=LithiraLiyanage&amp;theme=react&amp;hide_border=true&amp;background=0D1117&amp;ring=00D9FF&amp;fire=00D9FF&amp;currStreakLabel=58A6FF" alt="Contribution streak">
 </p>
-<img width="100%" src="https://raw.githubusercontent.com/LithiraLiyanage/LithiraLiyanage/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph">
+<img width="80%" src="https://raw.githubusercontent.com/LithiraLiyanage/LithiraLiyanage/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph">
 
 
 ## 🤝 Let's connect
