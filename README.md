@@ -21,25 +21,78 @@ I'm a final-year IT undergraduate at **SLIIT** in Sri Lanka. I build web applica
 
 <br clear="right">
 
-## Selected projects
+## ✨ Selected projects
 
-**[Serendib Sense](https://github.com/LithiraLiyanage/Serendib-Sense)** · Compares how three models interpret tourism reviews from Sri Lanka.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**[Auto-Nexa](https://github.com/LithiraLiyanage/Auto-Nexa-VSMS)** · Helps workshops manage bookings, repairs, spare parts and invoices.
+### 🌴 [Serendib Sense ↗](https://github.com/LithiraLiyanage/Serendib-Sense)
 
-**[CodeGuard AI](https://github.com/LithiraLiyanage/Codeguard-AI)** · Flags potential bugs in Python, JavaScript and Java code.
+What do travellers love about Sri Lanka? I compared three sentiment models to find out.
 
-**[UniSync](https://github.com/LithiraLiyanage/UniSync-Project)** · Brings academic resources, campus transport and a student marketplace together.
+`Python` `DistilBERT`
 
-**[CareLink](https://github.com/LithiraLiyanage/CareLink-App)** · Connects older adults with student companions for regular check-ins.
+</td>
+<td width="50%" valign="top">
 
-**[Gaja Wanshaya LK](https://github.com/LithiraLiyanage/Gaja-Wanshaya-LK)** · A Sinhala guide to Sri Lanka’s elephants, with profiles, maps and quizzes.
+### 🚙 [Auto-Nexa ↗](https://github.com/LithiraLiyanage/Auto-Nexa-VSMS)
 
-## 🧬 Inside Serendib Sense
+Track a vehicle from its first booking through repairs, parts and payment.
 
-**Can a model tell when a traveller has mixed feelings?** I compared three sentiment models on 2,423 held-out tourism reviews. DistilBERT reached **86.75% accuracy** and **0.7203 macro F1**, but it identified only **159 of 325 neutral reviews** correctly.
+`Laravel` `React`
 
-That gap is why I want to study where written feedback and star ratings disagree, especially when people switch between Sinhala and English.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ [CodeGuard AI ↗](https://github.com/LithiraLiyanage/Codeguard-AI)
+
+Spot potential bugs in Python, JavaScript and Java before merging code.
+
+`FastAPI` `Node.js`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 [UniSync ↗](https://github.com/LithiraLiyanage/UniSync-Project)
+
+Find course materials, plan a campus trip or browse the student marketplace.
+
+`JavaScript` `Campus services`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💗 [CareLink ↗](https://github.com/LithiraLiyanage/CareLink-App)
+
+Connect older adults with student companions for regular check-ins.
+
+`Flutter` `Firebase`
+
+</td>
+<td width="50%" valign="top">
+
+### 🐘 [Gaja Wanshaya LK ↗](https://github.com/LithiraLiyanage/Gaja-Wanshaya-LK)
+
+Explore Sri Lanka’s elephants through Sinhala stories, maps and quizzes.
+
+`JavaScript` `Node.js`
+
+</td>
+</tr>
+</table>
+
+## 🔬 Inside Serendib Sense
+
+**Which reviews were hardest to classify?** DistilBERT reached **86.75% accuracy** and **0.7203 macro F1** overall. The breakdown shows how often it identified each sentiment correctly.
+
+<img width="100%" src="./profile/sentiment-recall.svg" alt="DistilBERT recall on 2,423 reviews. Positive 94.7%, neutral 48.9%, negative 69.0%.">
+
+The model labelled **131 of 325 neutral reviews as positive**. I want to explore where written feedback and star ratings disagree, especially when travellers switch between Sinhala and English.
 
 [Explore the results ↗](https://github.com/LithiraLiyanage/Serendib-Sense/blob/main/reports/final_research_results.json) · [Read the evaluation code ↗](https://github.com/LithiraLiyanage/Serendib-Sense/blob/main/src/final_research_evaluation.py)
 
