@@ -1,142 +1,67 @@
-<h2 align="center">💻 Welcome to My GitHub Profile!</h2>
+<img src="./profile/hero.svg" width="100%" alt="Lithira Liyanage — Full-Stack Developer · Applied ML and NLP · Sri Lanka">
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=58a6ff&size=26&center=true&vCenter=true&width=650&lines=Hi+I'm+Lithira+Liyanage;Information+Technology+Student;Developer;AI+Engineering;Python+%7C+Spring+Boot+%7C+MERN+Learner" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=19&amp;pause=1900&amp;color=209CAE&amp;center=true&amp;vCenter=true&amp;width=540&amp;lines=Building+software+for+everyday+work;Exploring+how+machines+read+language;Testing+what+models+get+wrong" alt="Full-stack development and language model evaluation">
 </p>
-
----
-
-<h2 align="center">👨🏻‍💻 About Me</h2>
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="left" width="55%">
-
-<ul>
-  <li>🎓 Information Technology Undergraduate at SLIIT</li>
-  
-  <li>🌱 Learning Python | Laravel | Spring Boot</li>
-  
-  <li>🔭 Working on University & Personal Projects</li>
-  
-  <li>🎯 Goal: Become a Researcher | AI Enthusiast</li>
-  
-  <li>💡 Passionate about building scalable and user-friendly applications</li>
-  
-  <li>📫 How to reach me <a href="mailto:lithiraliyanage666@gmail.com">lithiraliyanage666@gmail.com</a></li>
-</ul>
-
-</td>
-
-<td align="center" width="45%">
-  <img src="Coding.gif" width="350" alt="Coding Animation" />
-</td>
-  </tr>
-</table>
-
-</div>
-
-<br>
-
-<hr>
-
-<h2 align="center">🛠️ Tech Stack</h2>
-
-<div align="center">
-
-<img 
-  src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,java,spring,python,mongodb,mysql,git,github,docker,postman,vscode,figma,tailwind&perline=10" 
-  alt="Tech Stack Icons" 
-/>
-
-</div>
-
-<br>
-
-<hr>
-
-<div align="center">
-
-
-
-##  🏆 GitHub Stats
-
-<img src="https://img.shields.io/badge/LEVEL-ADVANCED%20DEVELOPER-0969DA?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" />
-
-<img src="https://img.shields.io/badge/STATUS-IMPROVING%20FAST-2DA44E?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" />
-
-</div>
-
-<br/>
 
 <p align="center">
-  <img
-    src="./profile-summary-card-output/github_dark/3-stats.svg"
-    height="180"
-    alt="Lithira Liyanage GitHub Stats"
-  />
-  <img
-    src="./profile-summary-card-output/github_dark/1-repos-per-language.svg"
-    height="180"
-    alt="Lithira Liyanage Repository Languages"
-  />
+  <a href="https://lithira-liyanage.vercel.app/"><b>Portfolio ↗</b></a>　·　
+  <a href="https://www.linkedin.com/in/lithira-liyanage-667b99403/">LinkedIn</a>　·　
+  <a href="mailto:lithiraliyanage666@gmail.com">Email</a>　·　
+  <a href="https://medium.com/@lithiraliyanage666">Medium</a>
 </p>
 
+## Hi, I'm Lithira 👋
 
-<h2 align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=LithiraLiyanage&theme=react&hide_border=true&background=1F2937&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=c9d1d9&sideLabels=c9d1d9&dates=c9d1d9"
-    height="170"
-    alt="Lithira's GitHub Streak"
-  />
-  
-</div>
+<img align="right" width="29%" src="./profile/workstation.svg" alt="Animated model training terminal">
 
----
+I'm a final-year IT undergraduate at **SLIIT** in Sri Lanka. I build web applications with React and Laravel and use Python to study how language models interpret text.
 
-<h2 align="center">🐍 Contribution Snake</h2>
+I like tracing a problem from the first user interaction to the database, whether it's a mechanic completing a repair or a traveller describing a mixed experience.
 
-<div align="center">
-  <img
-    src="https://github.com/LithiraLiyanage/LithiraLiyanage/blob/output/github-contribution-grid-snake-dark.svg"
-    alt="Contribution Snake"
-  />
-</div>
+🟢 **Open to full-time roles** in software engineering and applied AI.
 
+<br clear="right">
+
+## Selected work
+
+| 🌴 [Serendib Sense](https://github.com/LithiraLiyanage/Serendib-Sense) | 🚗 [Auto-Nexa](https://github.com/LithiraLiyanage/Auto-Nexa-VSMS) |
+| :--- | :--- |
+| I compared three sentiment models on **2,423 held-out tourism reviews**. DistilBERT achieved **86.75% accuracy** and **0.7203 macro F1**. [Evaluation report ↗](https://github.com/LithiraLiyanage/Serendib-Sense/blob/main/reports/final_research_results.json) | I built a workshop system that takes a vehicle from booking to payment. Role permissions control who can update a job, and database transactions keep related changes together. [Test cases ↗](https://github.com/LithiraLiyanage/Auto-Nexa-VSMS/blob/main/docs/TEST_CASES.md) |
+| **🐘 [Gaja Wanshaya LK](https://github.com/LithiraLiyanage/Gaja-Wanshaya-LK)** | **📱 [CareLink](https://github.com/LithiraLiyanage/CareLink-App)** |
+| I built a Sinhala-first guide to Sri Lanka’s elephants. Visitors can explore tusker profiles, discover wildlife locations and test their knowledge with quizzes. | I worked with a team on a Flutter app that connects older adults with student companions and helps families follow wellbeing check-ins. |
+
+## Research interests
+
+**How well do sentiment models understand mixed experiences?** In Serendib Sense, DistilBERT correctly identified only 159 of 325 neutral reviews. I want to explore where star ratings and written feedback disagree, especially when people switch between Sinhala and English.
+
+My longer-term interests include explainable AI, low-resource languages and model evaluation.
+
+## Tools I use
+
+| Area | Technologies |
+| :--- | :--- |
+| Frontend & mobile | React · TypeScript · JavaScript · Tailwind CSS · Flutter |
+| Backend | Laravel · PHP · FastAPI · Node.js · Spring Boot |
+| Machine learning | Python · scikit-learn · pandas · NumPy · Hugging Face Transformers |
+| Data | MySQL · SQLite · MongoDB · Firebase |
+| Testing & delivery | Pest · pytest · Playwright · GitHub Actions · Docker · Vercel |
+
+<details>
+<summary><b>📊 GitHub activity, languages and contribution history</b></summary>
 <br>
+<p align="center">
+  <img width="48%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub statistics">
+  <img width="48%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Languages by repository">
+</p>
+<p align="center">
+  <img width="72%" src="https://streak-stats.demolab.com?user=LithiraLiyanage&amp;theme=react&amp;hide_border=true&amp;background=0D1117&amp;ring=00D9FF&amp;fire=00D9FF&amp;currStreakLabel=58A6FF" alt="Contribution streak">
+</p>
+<img width="100%" src="https://raw.githubusercontent.com/LithiraLiyanage/LithiraLiyanage/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph">
+</details>
 
-<hr>
+### Let's connect
 
+Have a role, research question or collaboration in mind? [Email me](mailto:lithiraliyanage666@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/lithira-liyanage-667b99403/).
 
-<h2 align="center">🌐 Connect with Me</h2>
-
-<div align="center">
-
-  <a href="mailto:lithiraliyanage666@gmail.com">
-    <img
-      src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white"
-      alt="Email"
-    />
-  </a>
-  
-  <a href="https://www.linkedin.com/in/lithira-liyanage-667b99403" target="_blank">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="LinkedIn"
-    />
-  </a>
-
-  <a href="https://medium.com/@lithiraliyanage666" target="_blank">
-    <img
-      src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"
-      alt="Medium"
-    />
-  </a>
-
-</div>
-
-<br>
-
-<hr>
+<img src="./profile/wave.svg" width="100%" alt="">
