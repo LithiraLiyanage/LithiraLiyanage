@@ -1,4 +1,4 @@
-<img width="100%" src="./profile/blue-circuit.svg" alt="Lithira Liyanage — Developer &amp; AI Enthusiast · SLIIT ">
+<img width="100%" src="./profile/blue-matrix.svg" alt="Lithira Liyanage — Developer &amp; AI Enthusiast · SLIIT ">
 
 <p align="center">
   <a href="https://lithira-liyanage.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-7844de?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"></a>
