@@ -141,7 +141,7 @@ Explore Sri Lanka’s elephants through Sinhala stories, maps and quizzes.
   <img width="40%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Languages by repository">
 </p>
 
-<img width="100%" src="https://raw.githubusercontent.com/LithiraLiyanage/LithiraLiyanage/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph">
+<img width="100%" src="https://raw.githubusercontent.com/LithiraLiyanage/LithiraLiyanage/output/github-contribution-grid-snake-blue.svg" alt="Animated contribution graph">
 
 
 ## 🤝 Let's connect
