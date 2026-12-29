@@ -14,7 +14,7 @@ jobs:
         with:
           github_user_name: LithiraLiyanage
           outputs: |
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake-blue.svg?palette=github-dark&color_snake=#a6f4ff&color_dots=#152339,#123e77,#1865bd,#299bff,#69cdff
 
       - uses: crazy-max/ghaction-github-pages@v3
         with:
